@@ -204,7 +204,7 @@ OrcaRouter is compatible with the Anthropic Messages API (`/v1/messages`) — th
 
 ### Using Atlas Cloud as your AI provider
 
-You can also point the web app's AI features at [Atlas Cloud](https://www.atlascloud.ai) — a multi-model gateway (DeepSeek, Z.ai, Moonshot, Qwen, OpenAI, Anthropic and others behind one key).
+You can also point the web app's AI features at [Atlas Cloud](https://www.atlascloud.ai?utm_source=github&utm_medium=link&utm_campaign=evil-read-arxiv) — a multi-model gateway (DeepSeek, Z.ai, Moonshot, Qwen, OpenAI, Anthropic and others behind one key).
 
 **Option A: select Atlas Cloud in Settings**
 
@@ -235,7 +235,7 @@ ANTHROPIC_API_KEY=your-atlas-cloud-key
 ANTHROPIC_BASE_URL=https://api.atlascloud.ai
 ```
 
-Atlas Cloud is compatible with the Anthropic Messages API (`/v1/messages`) — the SDK appends the `/v1` path automatically. Model ids are vendor-prefixed, e.g. `deepseek-ai/deepseek-v4-flash` or `moonshotai/kimi-k3`. Get a key at [console.atlascloud.ai](https://console.atlascloud.ai/api-keys).
+Atlas Cloud is compatible with the Anthropic Messages API (`/v1/messages`) — the SDK appends the `/v1` path automatically. Model ids are vendor-prefixed, e.g. `deepseek-ai/deepseek-v4-flash` or `moonshotai/kimi-k3`. Get a key at [console.atlascloud.ai](https://console.atlascloud.ai/api-keys?utm_source=github&utm_medium=link&utm_campaign=evil-read-arxiv).
 
 ```bash
 # 5. Start the Web app

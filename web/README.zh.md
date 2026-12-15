@@ -107,7 +107,7 @@ OrcaRouter 兼容 Anthropic Messages API（`/v1/messages`），SDK 会自动拼�
 
 ### 使用 Atlas Cloud 作为 AI 服务提供商
 
-也可以把 Web 应用的 AI 能力指向 [Atlas Cloud](https://www.atlascloud.ai)——一个多模型网关，用同一把密钥访问 DeepSeek、智谱、月之暗面、Qwen、OpenAI、Anthropic 等模型。
+也可以把 Web 应用的 AI 能力指向 [Atlas Cloud](https://www.atlascloud.ai?utm_source=github&utm_medium=link&utm_campaign=evil-read-arxiv)——一个多模型网关，用同一把密钥访问 DeepSeek、智谱、月之暗面、Qwen、OpenAI、Anthropic 等模型。
 
 **方式 A：设置页选择 Atlas Cloud**
 
@@ -131,7 +131,7 @@ OrcaRouter 兼容 Anthropic Messages API（`/v1/messages`），SDK 会自动拼�
 }
 ```
 
-Atlas Cloud 兼容 Anthropic Messages API（`/v1/messages`），SDK 会自动拼接 `/v1` 路径；模型 ID 带厂商前缀，例如 `deepseek-ai/deepseek-v4-flash`、`moonshotai/kimi-k3`。在 [console.atlascloud.ai](https://console.atlascloud.ai/api-keys) 获取密钥。
+Atlas Cloud 兼容 Anthropic Messages API（`/v1/messages`），SDK 会自动拼接 `/v1` 路径；模型 ID 带厂商前缀，例如 `deepseek-ai/deepseek-v4-flash`、`moonshotai/kimi-k3`。在 [console.atlascloud.ai](https://console.atlascloud.ai/api-keys?utm_source=github&utm_medium=link&utm_campaign=evil-read-arxiv) 获取密钥。
 
 ### 3. 配置研究兴趣
 
